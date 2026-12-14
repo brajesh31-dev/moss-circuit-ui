@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/moss-circuit-ui-canopy-shutter",
+  "version": "1.0.0",
+  "description": "Open four slats in a deliberate stagger, and let daylight through the gap.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/moss-circuit-ui.git",
+    "directory": "canopy-shutter"
+  },
+  "homepage": "https://brajesh31-dev.github.io/moss-circuit-ui/canopy-shutter/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/moss-circuit-ui/issues"
+  },
+  "exports": "./canopy-shutter.js",
+  "files": [
+    "canopy-shutter.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "web-components",
+    "animation",
+    "botanical",
+    "tactile",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
