@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/moss-circuit-ui-mycelium-matrix",
+  "version": "1.0.0",
+  "description": "Select any combination of four roots and trace independent lit paths across the moss.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/moss-circuit-ui.git",
+    "directory": "mycelium-matrix"
+  },
+  "homepage": "https://brajesh31-dev.github.io/moss-circuit-ui/mycelium-matrix/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/moss-circuit-ui/issues"
+  },
+  "exports": "./mycelium-matrix.js",
+  "files": [
+    "mycelium-matrix.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "web-components",
+    "animation",
+    "botanical",
+    "tactile",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
