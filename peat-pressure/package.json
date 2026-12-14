@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/moss-circuit-ui-peat-pressure",
+  "version": "1.0.0",
+  "description": "Press the spring against the wet peat cutaway with a direct drag or native range.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/moss-circuit-ui.git",
+    "directory": "peat-pressure"
+  },
+  "homepage": "https://brajesh31-dev.github.io/moss-circuit-ui/peat-pressure/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/moss-circuit-ui/issues"
+  },
+  "exports": "./peat-pressure.js",
+  "files": [
+    "peat-pressure.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "web-components",
+    "animation",
+    "botanical",
+    "tactile",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
