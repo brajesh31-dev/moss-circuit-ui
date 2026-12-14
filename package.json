@@ -1,0 +1,61 @@
+{
+  "name": "@brajesh31-dev/moss-circuit-ui",
+  "version": "1.0.0",
+  "description": "Eight tactile native botanical instrument controls in moss, wet bark and dew.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/moss-circuit-ui.git"
+  },
+  "homepage": "https://brajesh31-dev.github.io/moss-circuit-ui/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/moss-circuit-ui/issues"
+  },
+  "exports": {
+    ".": "./moss-circuit-ui.js",
+    "./dew-fader": "./dew-fader/dew-fader.js",
+    "./bark-toggle": "./bark-toggle/bark-toggle.js",
+    "./mycelium-matrix": "./mycelium-matrix/mycelium-matrix.js",
+    "./canopy-shutter": "./canopy-shutter/canopy-shutter.js",
+    "./spore-sifter": "./spore-sifter/spore-sifter.js",
+    "./fern-ratchet": "./fern-ratchet/fern-ratchet.js",
+    "./lichen-selector": "./lichen-selector/lichen-selector.js",
+    "./peat-pressure": "./peat-pressure/peat-pressure.js"
+  },
+  "files": [
+    "moss-circuit-ui.js",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "custom-elements.json",
+    "dew-fader/dew-fader.js",
+    "bark-toggle/bark-toggle.js",
+    "mycelium-matrix/mycelium-matrix.js",
+    "canopy-shutter/canopy-shutter.js",
+    "spore-sifter/spore-sifter.js",
+    "fern-ratchet/fern-ratchet.js",
+    "lichen-selector/lichen-selector.js",
+    "peat-pressure/peat-pressure.js"
+  ],
+  "keywords": [
+    "web-components",
+    "animation",
+    "botanical",
+    "tactile",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "pack": "node scripts/pack.mjs",
+    "test:browser": "node test/browser.cjs"
+  }
+}
