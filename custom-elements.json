@@ -1,0 +1,229 @@
+{
+  "schemaVersion": "1.0.0",
+  "modules": [
+    {
+      "kind": "javascript-module",
+      "path": "dew-fader/dew-fader.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "MossDewFader",
+          "tagName": "moss-dew-fader",
+          "customElement": true,
+          "description": "Slide a translucent drop down a wet leaf while the collecting pool broadens behind it.",
+          "events": [
+            {
+              "name": "moss-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "moss-dew-fader",
+          "declaration": {
+            "name": "MossDewFader",
+            "module": "dew-fader/dew-fader.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "bark-toggle/bark-toggle.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "MossBarkToggle",
+          "tagName": "moss-bark-toggle",
+          "customElement": true,
+          "description": "Flip a carved bark latch and watch its copper contact light after the arm settles.",
+          "events": [
+            {
+              "name": "moss-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "moss-bark-toggle",
+          "declaration": {
+            "name": "MossBarkToggle",
+            "module": "bark-toggle/bark-toggle.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "mycelium-matrix/mycelium-matrix.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "MossMyceliumMatrix",
+          "tagName": "moss-mycelium-matrix",
+          "customElement": true,
+          "description": "Select any combination of four roots and trace independent lit paths across the moss.",
+          "events": [
+            {
+              "name": "moss-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "moss-mycelium-matrix",
+          "declaration": {
+            "name": "MossMyceliumMatrix",
+            "module": "mycelium-matrix/mycelium-matrix.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "canopy-shutter/canopy-shutter.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "MossCanopyShutter",
+          "tagName": "moss-canopy-shutter",
+          "customElement": true,
+          "description": "Open four slats in a deliberate stagger, and let daylight through the gap.",
+          "events": [
+            {
+              "name": "moss-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "moss-canopy-shutter",
+          "declaration": {
+            "name": "MossCanopyShutter",
+            "module": "canopy-shutter/canopy-shutter.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "spore-sifter/spore-sifter.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "MossSporeSifter",
+          "tagName": "moss-spore-sifter",
+          "customElement": true,
+          "description": "Pick one of three mesh sizes and see different seed classes fall through the tray.",
+          "events": [
+            {
+              "name": "moss-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "moss-spore-sifter",
+          "declaration": {
+            "name": "MossSporeSifter",
+            "module": "spore-sifter/spore-sifter.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "fern-ratchet/fern-ratchet.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "MossFernRatchet",
+          "tagName": "moss-fern-ratchet",
+          "customElement": true,
+          "description": "Unfold or fold up to five frond pairs while a toothed wheel follows the step.",
+          "events": [
+            {
+              "name": "moss-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "moss-fern-ratchet",
+          "declaration": {
+            "name": "MossFernRatchet",
+            "module": "fern-ratchet/fern-ratchet.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "lichen-selector/lichen-selector.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "MossLichenSelector",
+          "tagName": "moss-lichen-selector",
+          "customElement": true,
+          "description": "Move a specimen marker among three original lichen silhouettes.",
+          "events": [
+            {
+              "name": "moss-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "moss-lichen-selector",
+          "declaration": {
+            "name": "MossLichenSelector",
+            "module": "lichen-selector/lichen-selector.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "peat-pressure/peat-pressure.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "MossPeatPressure",
+          "tagName": "moss-peat-pressure",
+          "customElement": true,
+          "description": "Press the spring against the wet peat cutaway with a direct drag or native range.",
+          "events": [
+            {
+              "name": "moss-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "moss-peat-pressure",
+          "declaration": {
+            "name": "MossPeatPressure",
+            "module": "peat-pressure/peat-pressure.js"
+          }
+        }
+      ]
+    }
+  ]
+}
