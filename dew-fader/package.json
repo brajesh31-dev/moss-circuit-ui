@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/moss-circuit-ui-dew-fader",
+  "version": "1.0.0",
+  "description": "Slide a translucent drop down a wet leaf while the collecting pool broadens behind it.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/moss-circuit-ui.git",
+    "directory": "dew-fader"
+  },
+  "homepage": "https://brajesh31-dev.github.io/moss-circuit-ui/dew-fader/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/moss-circuit-ui/issues"
+  },
+  "exports": "./dew-fader.js",
+  "files": [
+    "dew-fader.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "web-components",
+    "animation",
+    "botanical",
+    "tactile",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
