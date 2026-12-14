@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/moss-circuit-ui-fern-ratchet",
+  "version": "1.0.0",
+  "description": "Unfold or fold up to five frond pairs while a toothed wheel follows the step.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/moss-circuit-ui.git",
+    "directory": "fern-ratchet"
+  },
+  "homepage": "https://brajesh31-dev.github.io/moss-circuit-ui/fern-ratchet/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/moss-circuit-ui/issues"
+  },
+  "exports": "./fern-ratchet.js",
+  "files": [
+    "fern-ratchet.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "web-components",
+    "animation",
+    "botanical",
+    "tactile",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
