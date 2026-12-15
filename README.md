@@ -1,5 +1,7 @@
 # Moss Circuit UI
 
+[![CI](https://github.com/brajesh31-dev/moss-circuit-ui/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/brajesh31-dev/moss-circuit-ui/actions/workflows/ci.yml) · [MIT](LICENSE)
+
 ![Original illustration of wet bark, woody circuit traces, glowing dew, and ferns](docs/visuals/field-hero.svg)
 
 **Eight tactile instruments from a damp woodland field bench.** Ride water down a leaf gutter, flip a bark latch, unfold a fern, and trace the connections in a small root network. Native Web Components with original moss, wood and dew art by [Brajesh Kumar](https://github.com/brajesh31-dev).
@@ -9,6 +11,15 @@
 | **8 instruments** | **8 independent demos** | **9 package manifests** | **MIT** |
 | --- | --- | --- | --- |
 | Actual input and distinct material motion | Standalone HTML routes | Eight leaves and one umbrella | Original art and code |
+
+## Contents
+
+- [Instrument rack](#instrument-rack)
+- [Motion studies](#motion-studies)
+- [Quickstart](#quickstart)
+- [Verified releases and packages](docs/distribution.md)
+- [Documentation](#documentation)
+- [Project checklist](docs/checklist.csv)
 
 ## Instrument rack
 
@@ -44,7 +55,7 @@ const matrix = document.querySelector('moss-mycelium-matrix');
 matrix.addEventListener('moss-change', ({detail}) => console.log(detail.branches));
 ~~~
 
-Use `npm run pack` for checksum-listed local archives and install the desired leaf from `artifacts/`. [Installation and all eight package names](docs/installation.md) · [API and callbacks](docs/components.md).
+Use the [verified v1.0.0 GitHub Release or GitHub Packages](docs/distribution.md), or run `npm run pack` for checksum-listed local archives. [Installation and all eight package names](docs/installation.md) · [API and callbacks](docs/components.md).
 
 ## Documentation
 
@@ -56,4 +67,4 @@ Use `npm run pack` for checksum-listed local archives and install the desired le
 
 Node 22+ for repository tools; Playwright and Chromium for browser checks. There are no runtime dependencies. Package builds are not remote publication; verify GitHub Releases, GitHub Packages and public npm separately. This is a visual interface, not a real biological, agricultural or electrical measurement product.
 
-Original art and code © 2026 Brajesh Kumar. [MIT](LICENSE) · [Provenance](NOTICE).
+Original art and code © 2026 Brajesh Kumar. [MIT](LICENSE) · [Provenance](NOTICE) · [Community conduct](docs/code-of-conduct.md).
