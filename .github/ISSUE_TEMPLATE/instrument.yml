@@ -1,0 +1,32 @@
+name: Instrument or accessibility issue
+description: Report a reproducible state, input, motion or package problem.
+title: "[Instrument] "
+body:
+  - type: input
+    id: preview
+    attributes:
+      label: Instrument and standalone or gallery URL
+    validations:
+      required: true
+  - type: dropdown
+    id: input
+    attributes:
+      label: Input method
+      options:
+        - Keyboard or assistive technology
+        - Mouse or stylus
+        - Touch
+        - Installed module or application code
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Expected and observed behavior
+      description: Include the initial value, actions, whether reduced motion was active, and the final committed state.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Browser, device, viewport and package or commit
